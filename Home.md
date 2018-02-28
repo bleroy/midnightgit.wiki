@@ -39,7 +39,7 @@ The diff visualization shows a list of the files on the left (restricted to the 
 
 ## Interactive rebase
 
-## Create branch
+## Create / delete branch
 
 ## Checkout branch
 
@@ -52,3 +52,9 @@ The diff visualization shows a list of the files on the left (restricted to the 
 ## Cherry pick
 
 ## .gitignore
+
+## Stash
+
+## Reset
+
+### What else?
