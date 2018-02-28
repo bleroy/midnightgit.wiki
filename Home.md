@@ -31,6 +31,8 @@ The detailed view of a commit has two tabs: detailed information about the commi
 
 The diff visualization shows a list of the files on the left (restricted to the committed files by default, can switch ta a tree of the whole repo with committed files color-coded to be easily recognized), and the diff of the currently selected file on the right.
 
+## Open / create / clone repo
+
 ## New commit
 
 ## Push
@@ -42,3 +44,11 @@ The diff visualization shows a list of the files on the left (restricted to the 
 ## Checkout branch
 
 ## Pull / Fetch
+
+## Merge
+
+## Manage submodules
+
+## Cherry pick
+
+## .gitignore
