@@ -57,4 +57,8 @@ The diff visualization shows a list of the files on the left (restricted to the 
 
 ## Reset
 
+## File history
+
+## Blame
+
 ### What else?
