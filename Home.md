@@ -24,3 +24,9 @@ Each line features by default (customization could be added down the line):
 Navigation can be done using arrow keys, page up and down, end and home keys.
 
 Enter opens a detailed view of the commit.
+
+## Detailed commit view
+
+The detailed view of a commit has two tabs: detailed information about the commit, and diff visualization (default).
+
+The diff visualization shows a list of the files on the left (restricted to the committed files by default, can switch ta a tree of the whole repo with committed files color-coded to be easily recognized), and the diff of the currently selected file on the right.
