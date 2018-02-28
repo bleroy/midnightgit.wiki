@@ -30,3 +30,15 @@ Enter opens a detailed view of the commit.
 The detailed view of a commit has two tabs: detailed information about the commit, and diff visualization (default).
 
 The diff visualization shows a list of the files on the left (restricted to the committed files by default, can switch ta a tree of the whole repo with committed files color-coded to be easily recognized), and the diff of the currently selected file on the right.
+
+## New commit
+
+## Push
+
+## Interactive rebase
+
+## Create branch
+
+## Checkout branch
+
+## Pull / Fetch
